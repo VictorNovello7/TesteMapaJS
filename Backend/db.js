@@ -5,6 +5,13 @@ const { Pool } = require("pg");
 const production = process.env.NODE_ENV === "production";
 const databaseUrl = process.env.DATABASE_URL;
 
+console.log("Diagnóstico PostgreSQL:", {
+    databaseUrlExiste: !!databaseUrl,
+    nodeEnv: process.env.NODE_ENV,
+    hostConfigurado: !!process.env.DB_HOST,
+    ssl: production
+});
+
 const config = databaseUrl
     ? {
         connectionString: databaseUrl,
