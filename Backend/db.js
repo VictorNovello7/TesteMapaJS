@@ -18,9 +18,7 @@ const config = databaseUrl
         database: process.env.DB_NAME || process.env.PGDATABASE || "sistemaWade",
         user: process.env.DB_USER || process.env.PGUSER || "postgres",
         password: process.env.DB_PASSWORD || process.env.PGPASSWORD,
-        ssl: process.env.DB_SSL === "false"
-            ? false
-            : (production ? { rejectUnauthorized: false } : undefined)
+        ssl: production ? { rejectUnauthorized: false } : undefined
     };
 
 const pool = new Pool({
