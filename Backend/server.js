@@ -91,6 +91,11 @@ function consultarNominatim(url) {
 
         if (!resposta.ok) {
             console.error("Nominatim HTTP", resposta.status, texto.slice(0, 500));
+            console.error("Diagnóstico Nominatim:", {
+                status: resposta.status,
+                userAgent: process.env.NOMINATIM_USER_AGENT || "WadeBrasil padrão",
+                retryAfter: resposta.headers.get("retry-after")
+            });
             throw new ErroApi(502, "O serviço de mapas está temporariamente indisponível.");
         }
 
