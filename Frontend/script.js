@@ -62,7 +62,7 @@
   const FAQS = [
     { q: 'Quem pode usar o aplicativo da Wade?', a: 'O acesso ao aplicativo é por convite, para garantir organização e rastreabilidade desde o primeiro contato. Procure um consultor Wade para receber o seu.' },
     { q: 'O que posso fazer dentro do aplicativo?', a: 'Fazer compras integradas, acompanhar comissões calculadas automaticamente em tempo real, gerir a sua rede e ter controle financeiro, com saque claro e previsível. Também navegue pelas lojas BeFarm e BlueSafe.' },
-    { q: 'Como funciona o desconto em escala?', a: 'Os descontos crescem conforme a quantidade de produtos comprados. [Confirmar faixas e regras com a Wade]' },
+    { q: 'Como funciona o desconto em escala?', a: 'Os descontos crescem conforme a quantidade de produtos comprados.' },
     { q: 'Como baixo o aplicativo?', a: 'O app está disponível na App Store e no Google Play. Depois de instalar, entre com o convite recebido do seu consultor.' },
     { q: 'Como encontro um consultor perto de mim?', a: 'Na seção Consultores deste site, informe seu CEP ou e-mail e veja quem pode atender você.' }
   ];
